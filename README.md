@@ -9,6 +9,9 @@ In the office view, you can see each employee working at their desk and what the
 Not sure who to add? Ask the HR AI, and it suggests candidates that fit your current team (role, standing instructions, and which agent to use).
 A manager AI assigns the work. You set the goal, approve the plan, and check the results.
 
+<p align="center"><img src="img/office.png" width="800" alt="The office view in Hitori Company: AI employees seated at desks grouped by team, with short speech bubbles above some of them showing what they are working on. The running-projects bar and parts of some bubbles are blurred."></p>
+<p align="center"><img src="img/hr.png" width="800" alt="The hiring view: below a request to the HR AI, three candidate cards for new AI employees, each showing a photo, name, role, which agent to use, and why it is suggested. The standing instructions are folded and open on click."></p>
+
 The face photos included with the app are of people who do not exist; they were made with AI.
 
 Website: https://kazuya83.github.io/hitori-company-releases/
