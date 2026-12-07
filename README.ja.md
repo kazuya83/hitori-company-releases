@@ -1,0 +1,105 @@
+[English](README.md) | 日本語
+
+# ひとりカンパニー
+
+<p align="center"><img src="img/icon-384.png" width="160" height="160" alt="ひとりカンパニーのアイコン。前に黄色い人が1人、後ろにミント色の人が3人いる"></p>
+
+ひとりカンパニーは、AI エージェント社員のチームを Mac の上に置くアプリです。
+オフィスの画面で、社員がそれぞれの席で働くようすと、いま何をしているかが見えます。
+どんな社員を入れるか迷ったら、人事役の AI に相談すると、今のチームに合う候補（役割・いつも守ること・使うエージェント）を出してくれます。
+マネージャー役の AI が仕事を割り振り、あなたは目標を出して、計画を承認し、できたものを確かめます。
+
+最初から入っている顔写真は AI で作った実在しない人物です。
+
+紹介ページ: https://kazuya83.github.io/hitori-company-releases/
+
+## 動かすのに必要なもの
+
+- macOS が動く Mac（Apple シリコン・Intel のどちらも、それぞれ用の .dmg があります）
+- **使う AI エージェント**: Claude Code（最初の設定）・Codex CLI・Gemini CLI・Cursor CLI から、社員ごとに選べます。Claude Code 以外は、設定の「エージェント」で使うにすると選べます。どれもこのアプリには入っていないので、ご自身で入れてください。AI の利用料は別で、お使いの AI サービスの API キーなどで使った分だけかかります。このアプリからの請求はありません。
+- **git**
+- **GitHub CLI（gh）**（`gh auth login` でサインインしておいてください）
+
+> Claude Code は Anthropic、Codex CLI は OpenAI、Gemini CLI は Google、Cursor CLI は Anysphere（Cursor）の製品です。ひとりカンパニーは個人が作ったアプリで、この4社のどれとも関係ありません。
+
+## インストール
+
+### おすすめ: ターミナルから入れる（install.sh）
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash
+```
+
+お使いの Mac（Apple シリコンか Intel か）に合う最新の版をダウンロードして、「アプリケーション」フォルダに入れます。
+このアプリは Apple の署名・公証を受けていないため、install.sh はダウンロードしたときに付く印（`com.apple.quarantine`）を外してから入れます。
+
+- 新しい版に入れ直すときは、同じコマンドをもう一度実行します。アプリが開いていたら、いったん終了してから入れ直し、もう一度開きます。
+- 版を指定して入れるとき:
+
+  ```bash
+  curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash -s -- --version 0.1.0
+  ```
+
+### .dmg をダウンロードして手で入れる
+
+1. [Releases](https://github.com/kazuya83/hitori-company-releases/releases/latest) から、お使いの Mac に合う .dmg をダウンロードします。
+   - Apple シリコン（M1 以降）: `hitori-company-<版>-mac-arm64.dmg`
+   - Intel: `hitori-company-<版>-mac-x64.dmg`
+2. .dmg を開き、中のアプリを「アプリケーション」フォルダに入れます。
+
+ダウンロードした .dmg が正しいかは、同じ Release にある `SHA256SUMS.txt` で確かめられます（.dmg と同じフォルダに置いて、ターミナルで実行します）。
+
+```bash
+cd ~/Downloads
+shasum -a 256 -c SHA256SUMS.txt --ignore-missing
+```
+
+ダウンロードした .dmg の行に `OK` と出れば正しいファイルです。
+
+#### はじめて開くとき（.dmg から入れた場合）
+
+このアプリは、個人が無料で配っているもので、Apple の署名・公証を受けていません。そのため、はじめて開くときに macOS の警告が出て、アプリが開かずに止まります。開くかどうかは、ご自身で判断してください。
+
+macOS 15 以降では、次の手順で開けます。
+
+1. アプリを開こうとします（警告が出て止まります）。
+2. アップルメニュー ＞「システム設定」＞「プライバシーとセキュリティ」を開き、下の「セキュリティ」の所にある **「このまま開く」** を押します（このボタンは、開こうとしてから約1時間だけ表示されます）。
+3. ログインパスワードを入れて「OK」を押します。
+4. もう一度出る確認で「開く」を押します。
+
+1回開けば、次からはふつうに開けます。
+macOS 15 以降では、右クリック（Control-クリック）の「開く」では開けません。
+
+macOS 14 では、Finder でアプリを右クリック（Control-クリック）して「開く」を選び、もう一度出る確認で「開く」を押します。1回開けば、次からはふつうに開けます。
+
+Apple の説明:
+- [開発元が不明な Mac アプリを開く](https://support.apple.com/ja-jp/guide/mac-help/mh40616/mac)
+- [Mac でアプリを安全に開く](https://support.apple.com/ja-jp/102445)
+- [開発元が不明な Mac アプリを開く（macOS 14）](https://support.apple.com/ja-jp/guide/mac-help/mh40616/14.0/mac/14.0)
+
+## アンインストール
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash -s -- --uninstall
+```
+
+「アプリケーション」フォルダからアプリを消します。手で消すときは、アプリをゴミ箱に入れてください。
+
+アプリのデータ（AI 社員・部署などの設定）は消しません。いらなくなったら、次のフォルダをご自身で消してください。
+
+```
+~/Library/Application Support/io.github.kazuya83.hitoricompany
+```
+
+## 料金
+
+無料です。購入や月額料金はありません。すべての機能を使えます。
+（AI の利用料は別です。「動かすのに必要なもの」をご覧ください。）
+
+## ソースコードについて
+
+ソースコードは公開していません。このリポジトリは、アプリと install.sh を配るためだけの場所です。
+
+## 問い合わせ先
+
+不具合の報告やご意見は、作者の X（[https://x.com/himatsukuri_kob](https://x.com/himatsukuri_kob)）へお寄せください。

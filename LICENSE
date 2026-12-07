@@ -1,0 +1,28 @@
+ひとりカンパニー（Hitori Company）利用条件 / Terms of Use
+
+Copyright (c) 2026 kazuya83. All rights reserved.
+
+これはオープンソース（OSI 承認）のライセンスではありません。
+This is NOT an open-source (OSI-approved) license.
+
+[日本語]
+1. このソフトウェア（.dmg・アプリ・install.sh を含む）は、個人でも仕事でも無料で使えます。
+2. 次のことは禁止します: 再配布（ほかの場所への再アップロードを含む）、販売・有償での提供、改変、
+   リバースエンジニアリング（逆コンパイル・逆アセンブルを含む）。入手は公式の配布場所
+   https://github.com/kazuya83/hitori-company-releases からに限ります。
+3. このソフトウェアは「現状のまま」提供し、どんな保証もしません。使ったことで起きた損害について、
+   著作権者は法律で許される範囲で責任を負いません。
+4. 上の条件に書かれていない権利は、すべて著作権者に残ります。
+
+[English]
+1. You may use this software (including the .dmg, the app and install.sh) free of charge,
+   for both personal and commercial purposes.
+2. You may NOT redistribute it (including re-uploading it elsewhere), sell it or provide it
+   for a fee, modify it, or reverse engineer it (including decompiling or disassembling it).
+   Obtain it only from https://github.com/kazuya83/hitori-company-releases.
+3. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. TO THE EXTENT PERMITTED BY
+   LAW, THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY DAMAGE ARISING FROM ITS USE.
+4. All rights not expressly granted here are reserved by the copyright holder.
+
+日本語と英語で意味が食い違うときは、日本語を優先します。
+If the Japanese and English texts differ, the Japanese text prevails.
