@@ -29,6 +29,8 @@ Website: https://kazuya83.github.io/hitori-company-releases/
 
 In your Applications folder, the app is named **ひとりカンパニー** (Hitori Company in Japanese).
 
+In this version (v0.1.0), the working folder is still named `~/AgentOffice` and the executable is still named `agent-office`. They will be renamed in a future version.
+
 ### Recommended: install from Terminal (install.sh)
 
 ```bash
