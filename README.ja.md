@@ -103,7 +103,7 @@ curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/ma
 
 ## ソースコードについて
 
-ソースコードは公開していません。このリポジトリは、アプリと install.sh を配るためだけの場所です。
+ソースコードは [https://github.com/kazuya83/hitori-company](https://github.com/kazuya83/hitori-company) にあります。ライセンスは、見るのは自由だが、改変・再配布はできない独自のライセンスです（ソースのリポジトリの LICENSE をご覧ください）。このリポジトリは、アプリと install.sh を配るための場所で、このリポジトリの LICENSE は配っているアプリと install.sh の条件です。
 
 ## 問い合わせ先
 

@@ -105,7 +105,7 @@ Free. There is no purchase and no monthly fee. All features are available.
 
 ## Source code
 
-The source code is not public. This repository is only for distributing the app and install.sh.
+The source code is at [https://github.com/kazuya83/hitori-company](https://github.com/kazuya83/hitori-company). It is under a custom license: you are free to view it, but you may not modify or redistribute it (see the LICENSE in that repository). This repository is for distributing the app and install.sh, and its LICENSE covers the distributed app and install.sh.
 
 ## Contact
 
