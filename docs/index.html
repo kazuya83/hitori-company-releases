@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ひとりカンパニー ― ひとりのまま、AI の部署を持とう。</title>
 <meta name="description" content="ひとりカンパニーは、役割ごとの AI エージェント社員をチームにして、仕事を任せる Mac アプリです。無料で、すべての機能を使えます。">
-<meta name="theme-color" content="#2E7D5B">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png">
@@ -17,6 +17,7 @@
 <meta property="og:url" content="https://kazuya83.github.io/hitori-company-releases/">
 <meta property="og:image" content="https://kazuya83.github.io/hitori-company-releases/img/ogp_1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kazuya83.github.io/hitori-company-releases/img/ogp_1200x630.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -68,7 +69,7 @@
     </div>
     <div class="wrap">
       <figure class="shot shot-hero">
-        <img src="img/office.png" width="1600" height="900" alt="ひとりカンパニーのオフィスの画面。AI 社員が部署ごとの島の席に座り、何人かの頭の上の吹き出しに、いましている作業が短く出ている。右下の休憩スペースにも社員がいる。上の「動いているプロジェクト」の欄と、床の部署の札、吹き出しの一部はぼかしている">
+        <img src="img/office.png" width="1600" height="900" alt="ひとりカンパニーのオフィスの画面。木の床のオフィスに部署ごとの島があり、AI 社員が名前の札を付けて席に座っている。1人の頭の上の吹き出しに、いましている作業が短く出ている。右下には休憩スペースがある。上には在籍の人数・作業中の人数・未着手のタスクの数と、動いているプロジェクトが並んでいる">
       </figure>
     </div>
   </section>
@@ -95,7 +96,7 @@
         </article>
       </div>
       <figure class="shot">
-        <img src="img/hr.png" width="1600" height="900" alt="人事・採用の画面。人事役の AI 社員への相談の文の下に、AI 社員の候補が3人分、カードで並んでいる。カードには顔写真・名前・役割・使うエージェント・すすめる理由が出ていて、「いつも守ること」は開いて見る形になっている。相談の文の一部と、候補1人のすすめる理由、社員1人の役割はぼかしている">
+        <img src="img/hr.png" width="1600" height="900" alt="人事・採用の画面。相談する人事役の AI 社員と相談の入力欄の下に、前に相談した文と、AI 社員の候補3人のカードが並んでいる。カードには顔写真・名前・役割・使うエージェント・すすめる理由が出ていて、「いつも守ること」は開いて見る形になっている。3人とも「採用しました」になっている">
       </figure>
     </div>
   </section>
@@ -330,8 +331,9 @@
     }
     function show(btn, text) {
       btn.textContent = text;
+      btn.classList.add('is-copied'); // 押したあとの見た目（style.css の .copy-btn.is-copied）
       clearTimeout(btn._t);
-      btn._t = setTimeout(function () { btn.textContent = 'コピー'; }, 2000);
+      btn._t = setTimeout(function () { btn.textContent = 'コピー'; btn.classList.remove('is-copied'); }, 2000);
     }
     var btns = document.querySelectorAll('[data-copy]');
     for (var i = 0; i < btns.length; i++) {
@@ -364,3 +366,6 @@
 
 </body>
 </html>
+<!-- 変更履歴
+  2026-12-08 14:2x 渡辺: office.png・hr.png を社長の画面写真（12/8 14:00 撮影）に差しかえ、2枚の alt を画像の中身に合わせて書きかえた。twitter:image を足した（site_owner_images）
+-->
