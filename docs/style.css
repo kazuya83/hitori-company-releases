@@ -93,6 +93,49 @@ pre code { background: none; color: inherit; padding: 0; white-space: pre-wrap; 
 .btn-primary { background: var(--yellow); color: var(--ink); box-shadow: 0 3px 0 rgba(0,0,0,0.18); }
 .btn-primary:hover { background: #FFE58A; color: var(--ink); }
 
+.btn-outline { background: transparent; color: var(--white); border: 2px solid var(--white); padding: 12px 34px; }
+.btn-outline:hover { background: rgba(255,255,255,0.12); color: var(--white); }
+
+/* ---- コピーボタン付きのコマンド ---- */
+.codebox { position: relative; margin: 12px 0 16px; }
+.codebox pre { margin: 0; padding-right: 92px; }
+.copy-btn {
+  position: absolute; top: 8px; right: 8px;
+  font: inherit; font-size: 13px; font-weight: 700;
+  padding: 5px 12px;
+  border: 0; border-radius: 6px;
+  background: var(--yellow); color: var(--ink);
+  cursor: pointer;
+}
+.copy-btn:hover { background: #FFE58A; }
+.copy-btn:focus-visible { outline: 2px solid var(--white); outline-offset: 2px; }
+.copy-btn[hidden] { display: none; }
+
+/* ---- ヒーローの「すぐ使う」場所 ---- */
+.get {
+  max-width: 760px; margin: 28px auto 40px;
+  text-align: left;
+  background: rgba(0,0,0,0.16);
+  border: 1px solid rgba(255,255,255,0.22);
+  border-radius: 14px;
+  padding: 20px 22px 16px;
+}
+.get-label { margin: 0 0 6px; font-weight: 700; color: var(--yellow); }
+.get-label + .dmg-btns { margin-top: 10px; }
+.get .codebox { margin: 0 0 6px; }
+.codebox-hero pre { background: #163A2B; font-size: 14px; }
+.get-sub { margin: 0 0 18px; font-size: 13px; color: #EAF5EF; line-height: 1.7; }
+.get-sub a, .get-links a { color: var(--yellow); }
+.dmg-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 10px; }
+.btn-dmg { font-size: 16px; text-align: center; }
+.not-mac {
+  margin: 0 0 12px; padding: 8px 12px;
+  background: var(--yellow); color: var(--ink);
+  border-radius: 6px; font-weight: 700; font-size: 14px;
+}
+.not-mac[hidden] { display: none; }
+.get-links { margin: 0; font-size: 14px; }
+
 /* ---- スクリーンショットの置き場所 ---- */
 .shot { margin: 0; }
 .shot img { color: var(--ink); background: var(--paper); } /* 画像が読めないときも alt を読めるように */
@@ -181,6 +224,9 @@ h3 { font-size: 19px; margin: 28px 0 8px; line-height: 1.5; }
   .br-sp { display: inline; }
   .hero { padding-top: 40px; }
   .btn { width: 100%; }
+  .get { padding: 16px 14px 12px; }
+  .btn-dmg { padding-left: 16px; padding-right: 16px; }
+  .codebox pre { padding-right: 16px; padding-top: 44px; }
   .section { padding: 48px 0; }
   .price-box { padding: 18px; }
 }

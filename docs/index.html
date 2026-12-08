@@ -40,15 +40,30 @@
     <div class="wrap hero-inner">
       <img class="hero-icon" src="img/icon-192.png" srcset="img/icon-192.png 1x, img/icon-384.png 2x" width="120" height="120" alt="ひとりカンパニーのアイコン">
       <p class="tagline">ひとりカンパニー ― ひとりのまま、<span class="nw">AI の部署を持とう。</span></p>
-      <h1>AI 社員が働くオフィスを、<br class="br-sp">あなたの Mac に。</h1>
+      <h1>AI 社員が働く<span class="nw">オフィスを、</span><br class="br-sp">あなたの Mac に。</h1>
       <p class="lead">
-        ひとりカンパニーは、役割ごとの AI エージェント社員をチームにして、仕事を任せる Mac アプリです。<br>
-        オフィスの画面では、社員がそれぞれの席で働き、作業中は「いま何をしているか」が頭の上の吹き出しに出ます。<br>
-        どんな社員を入れればいいか迷ったら、人事役の AI に相談してください。今のチームを見て、足りない役割の候補を、いつも守ることや使うエージェントまで決めて出してくれます。
+        役割ごとの AI エージェント社員をチームにして、仕事を任せる Mac アプリです。社員はオフィスの席で働き、作業中は「いま何をしているか」が頭の上の吹き出しに出ます。<br>
+        どんな社員を入れればいいか迷ったら、人事役の AI に相談できます。無料で、すべての機能を使えます。
       </p>
-      <div class="cta">
-        <a class="btn btn-primary" href="https://github.com/kazuya83/hitori-company-releases/releases/latest">無料でダウンロード</a>
-        <p class="cta-note">macOS 専用（Apple シリコン・Intel）／ <a href="#install">入れ方と、はじめて開くとき</a></p>
+
+      <!-- ===== すぐ使うための場所 ===== -->
+      <div class="get" id="get">
+        <p class="get-label">ターミナルに貼って実行する（おすすめ）</p>
+        <div class="codebox codebox-hero">
+          <pre><code>curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash</code></pre>
+          <button type="button" class="copy-btn" data-copy hidden>コピー</button>
+        </div>
+        <p class="get-sub">お使いの Mac（Apple シリコンか Intel か）に合う版を選んで、「アプリケーション」フォルダに入れます。</p>
+
+        <p class="get-label">.dmg をダウンロードして入れる</p>
+        <div class="dmg-btns">
+          <a class="btn btn-primary btn-dmg" href="https://github.com/kazuya83/hitori-company-releases/releases/download/v0.1.0/hitori-company-0.1.0-mac-arm64.dmg">Apple シリコン用 .dmg を<span class="nw">ダウンロード</span></a>
+          <a class="btn btn-outline btn-dmg" href="https://github.com/kazuya83/hitori-company-releases/releases/download/v0.1.0/hitori-company-0.1.0-mac-x64.dmg">Intel 用 .dmg を<span class="nw">ダウンロード</span></a>
+        </div>
+        <p class="not-mac" id="not-mac" hidden role="note">今は Mac 専用です。この端末（Windows・Linux・スマホなど）では使えません。Mac でこのページを開くと入れられます。</p>
+        <p class="get-sub">v0.1.0・無料。チップの種類は、アップルメニュー ＞「この Mac について」で分かります（Apple M〜 なら Apple シリコン、Intel 〜 なら Intel）。<br>
+        Apple の署名・公証を受けていないため、.dmg から入れると、はじめて開くときに macOS の警告が出ます（<a href="#first-open">開き方</a>）。</p>
+        <p class="get-links"><a href="https://github.com/kazuya83/hitori-company-releases/releases">すべての版（Releases）</a> ／ <a href="#install">入れ方のくわしい説明</a></p>
       </div>
     </div>
     <div class="wrap">
@@ -143,13 +158,19 @@
       <p>今の版（v0.1.0）では、作業フォルダの名前は <code class="nw">~/AgentOffice</code>、実行ファイルの名前は <code class="nw">agent-office</code> のままです（次の版で直します）。</p>
 
       <h3>おすすめ: ターミナルから入れる（install.sh）</h3>
-      <pre><code>curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash</code></pre>
+      <div class="codebox">
+        <pre><code>curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash</code></pre>
+        <button type="button" class="copy-btn" data-copy hidden>コピー</button>
+      </div>
       <p>お使いの Mac（Apple シリコンか Intel か）に合う最新の版をダウンロードして、「アプリケーション」フォルダに入れます。<br>
       このアプリは Apple の署名・公証を受けていないため、install.sh はダウンロードしたときに付く印（<code>com.apple.quarantine</code>）を外してから入れます。</p>
       <ul class="list">
         <li>新しい版に入れ直すときは、同じコマンドをもう一度実行します。アプリが開いていたら、いったん終了してから入れ直し、もう一度開きます。</li>
         <li>版を指定して入れるとき:
-          <pre><code>curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash -s -- --version 0.1.0</code></pre>
+          <div class="codebox">
+            <pre><code>curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash -s -- --version 0.1.0</code></pre>
+            <button type="button" class="copy-btn" data-copy hidden>コピー</button>
+          </div>
         </li>
       </ul>
 
@@ -195,7 +216,10 @@
       <ol class="list">
         <li>表示の「キャンセル」を押して閉じます（「ゴミ箱に入れる」は押さないでください）。</li>
         <li>アプリを「アプリケーション」フォルダに入れた状態で、ターミナルで次を実行します。
-          <pre><code>xattr -dr com.apple.quarantine "/Applications/ひとりカンパニー.app"</code></pre>
+          <div class="codebox">
+            <pre><code>xattr -dr com.apple.quarantine "/Applications/ひとりカンパニー.app"</code></pre>
+            <button type="button" class="copy-btn" data-copy hidden>コピー</button>
+          </div>
         </li>
         <li>もう一度アプリを開きます。</li>
       </ol>
@@ -217,7 +241,10 @@
       <pre><code>~/Library/Application Support/io.github.kazuya83.hitoricompany</code></pre>
 
       <h3>アンインストール</h3>
-      <pre><code>curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash -s -- --uninstall</code></pre>
+      <div class="codebox">
+        <pre><code>curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash -s -- --uninstall</code></pre>
+        <button type="button" class="copy-btn" data-copy hidden>コピー</button>
+      </div>
       <p>「アプリケーション」フォルダからアプリを消します。手で消すときは、アプリをゴミ箱に入れてください。<br>
       アプリのデータは消しません。いらなくなったら、上のフォルダをご自身で消してください。</p>
     </div>
@@ -290,6 +317,50 @@
     <p><a href="https://github.com/kazuya83/hitori-company-releases">GitHub（配る専用のリポジトリ）</a></p>
   </div>
 </footer>
+
+<script>
+  // コピーボタン: 押すとコマンドをクリップボードに入れる。使えないときは文字を選んだ状態にする
+  (function () {
+    function selectText(el) {
+      var range = document.createRange();
+      range.selectNodeContents(el);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    }
+    function show(btn, text) {
+      btn.textContent = text;
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () { btn.textContent = 'コピー'; }, 2000);
+    }
+    var btns = document.querySelectorAll('[data-copy]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].hidden = false; // JS が動くときだけボタンを出す
+      btns[i].addEventListener('click', function () {
+        var btn = this;
+        var code = btn.parentNode.querySelector('code');
+        var text = code.textContent;
+        var fallback = function () { selectText(code); show(btn, '選択しました（⌘C でコピー）'); };
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(function () { show(btn, 'コピーしました'); }, fallback);
+        } else {
+          fallback();
+        }
+      });
+    }
+  })();
+
+  // Mac 以外（Windows・Linux・スマホ・タブレット）で開いたときは「今は Mac 専用です」を出す
+  (function () {
+    var ua = navigator.userAgent;
+    var isMacUA = /Macintosh|Mac OS X/i.test(ua) && !/iPhone|iPad|iPod|Mobile/i.test(ua);
+    var isIPad = /Macintosh/i.test(ua) && navigator.maxTouchPoints > 1; // iPad は Mac と名乗ることがある
+    if (!isMacUA || isIPad) {
+      var el = document.getElementById('not-mac');
+      if (el) el.hidden = false;
+    }
+  })();
+</script>
 
 </body>
 </html>
