@@ -4,7 +4,7 @@
 
 <p align="center"><img src="img/icon-384.png" width="160" height="160" alt="ひとりカンパニーのアイコン。前に黄色い人が1人、後ろにミント色の人が3人いる"></p>
 
-ひとりカンパニーは、AI エージェント社員のチームを Mac の上に置くアプリです。
+ひとりカンパニーは、AI エージェント社員のチームを、あなたのパソコン（Mac・Windows）に置くアプリです。
 オフィスの画面で、社員がそれぞれの席で働くようすと、いま何をしているかが見えます。
 どんな社員を入れるか迷ったら、人事役の AI に相談すると、今のチームに合う候補（役割・いつも守ること・使うエージェント）を出してくれます。
 マネージャー役の AI が仕事を割り振り、あなたは目標を出して、計画を承認し、できたものを確かめます。
@@ -18,18 +18,18 @@
 
 ## 動かすのに必要なもの
 
-- macOS が動く Mac（Apple シリコン・Intel のどちらも、それぞれ用の .dmg があります）
+- macOS が動く Mac（Apple シリコン・Intel のどちらも、それぞれ用の .dmg があります）、または Windows 10・11（64 ビット）のパソコン（v0.1.1 から。セットアップの .exe があります）
 - **使う AI エージェント**: Claude Code（最初の設定）・Codex CLI・Gemini CLI・Cursor CLI から、社員ごとに選べます。Claude Code 以外は、設定の「エージェント」で使うにすると選べます。どれもこのアプリには入っていないので、ご自身で入れてください。AI の利用料は別で、お使いの AI サービスの API キーなどで使った分だけかかります。このアプリからの請求はありません。
-- **git**
+- **git**（Windows では [Git for Windows](https://gitforwindows.org/)。Claude Code も使います）
 - **GitHub CLI（gh）**（`gh auth login` でサインインしておいてください）
 
 > Claude Code は Anthropic、Codex CLI は OpenAI、Gemini CLI は Google、Cursor CLI は Anysphere（Cursor）の製品です。ひとりカンパニーは個人が作ったアプリで、この4社のどれとも関係ありません。
 
 ## インストール
 
-今の版（v0.1.0）では、作業フォルダの名前は `~/AgentOffice`、実行ファイルの名前は `agent-office` のままです（次の版で直します）。
+今の版（v0.1.1）では、作業フォルダの名前は `~/AgentOffice`、実行ファイルの名前は `agent-office` のままです（次の版で直します）。
 
-### おすすめ: ターミナルから入れる（install.sh）
+### Mac: おすすめはターミナルから入れる（install.sh）
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash
@@ -42,10 +42,10 @@ curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/ma
 - 版を指定して入れるとき:
 
   ```bash
-  curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash -s -- --version 0.1.0
+  curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash -s -- --version 0.1.1
   ```
 
-### .dmg をダウンロードして手で入れる
+### Mac: .dmg をダウンロードして手で入れる
 
 1. [Releases](https://github.com/kazuya83/hitori-company-releases/releases/latest) から、お使いの Mac に合う .dmg をダウンロードします。
    - Apple シリコン（M1 以降）: `hitori-company-<版>-mac-arm64.dmg`
@@ -82,7 +82,18 @@ Apple の説明:
 - [Mac でアプリを安全に開く](https://support.apple.com/ja-jp/102445)
 - [開発元が不明な Mac アプリを開く（macOS 14）](https://support.apple.com/ja-jp/guide/mac-help/mh40616/14.0/mac/14.0)
 
+### Windows: セットアップの .exe で入れる
+
+1. [Releases](https://github.com/kazuya83/hitori-company-releases/releases/latest) から `hitori-company-<版>-windows-x64-setup.exe` をダウンロードします。
+2. ダウンロードした .exe を開きます。「Windows によって PC が保護されました」と出たら、**「詳細情報」**を押してから**「実行」**を押します（個人が無料で配っているもので、署名を受けていないために出ます。実行するかは、ご自身で判断してください）。
+3. セットアップの案内に沿って進めます。入れ終わると、スタートメニューから「ひとりカンパニー」を開けます。
+
+ダウンロードした .exe が正しいかは、同じ Release にある `SHA256SUMS.txt` の値と、PowerShell で `Get-FileHash .\hitori-company-<版>-windows-x64-setup.exe` を実行して出る値が同じかで確かめられます。
+install.sh は Mac 用で、Windows では使いません。
+
 ## アンインストール
+
+### Mac
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash -s -- --uninstall
@@ -95,6 +106,12 @@ curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/ma
 ```
 ~/Library/Application Support/io.github.kazuya83.hitoricompany
 ```
+
+### Windows
+
+「設定」＞「アプリ」＞「インストールされているアプリ」で「ひとりカンパニー」の「…」から「アンインストール」を選びます。
+
+アプリのデータは消しません。いらなくなったら、`%APPDATA%\io.github.kazuya83.hitoricompany` をご自身で消してください。
 
 ## 料金
 

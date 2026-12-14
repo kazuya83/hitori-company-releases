@@ -4,7 +4,7 @@ English | [日本語](README.ja.md)
 
 <p align="center"><img src="img/icon-384.png" width="160" height="160" alt="Hitori Company app icon: one yellow person in front and three mint-green people behind"></p>
 
-Hitori Company is a Mac app that gives you a team of AI agent employees.
+Hitori Company is a Mac and Windows app that gives you a team of AI agent employees.
 In the office view, you can see each employee working at their desk and what they are doing right now.
 Not sure who to add? Ask the HR AI, and it suggests candidates that fit your current team (role, standing instructions, and which agent to use).
 A manager AI assigns the work. You set the goal, approve the plan, and check the results.
@@ -18,9 +18,9 @@ Website: https://kazuya83.github.io/hitori-company-releases/
 
 ## Requirements
 
-- A Mac running macOS (there is a separate .dmg for Apple silicon and for Intel)
+- A Mac running macOS (there is a separate .dmg for Apple silicon and for Intel), or a Windows 10 or 11 (64-bit) PC (from v0.1.1; there is a setup .exe)
 - **AI agent**: Choose from Claude Code (the default), Codex CLI, Gemini CLI, and Cursor CLI for each employee. To use one other than Claude Code, turn it on under Agents in Settings. None of them is bundled with this app, so install the one you use yourself. AI usage fees are separate: you pay only for what you use with the API key or other credentials of your AI service. This app does not bill you.
-- **git**
+- **git** (on Windows, [Git for Windows](https://gitforwindows.org/), which Claude Code also uses)
 - **GitHub CLI (gh)**, signed in with `gh auth login`
 
 > Claude Code is a product of Anthropic, Codex CLI of OpenAI, Gemini CLI of Google, and Cursor CLI of Anysphere (Cursor). Hitori Company is made by an individual developer and is not affiliated with any of these four companies.
@@ -29,9 +29,9 @@ Website: https://kazuya83.github.io/hitori-company-releases/
 
 In your Applications folder, the app is named **ひとりカンパニー** (Hitori Company in Japanese).
 
-In this version (v0.1.0), the working folder is still named `~/AgentOffice` and the executable is still named `agent-office`. They will be renamed in a future version.
+In this version (v0.1.1), the working folder is still named `~/AgentOffice` and the executable is still named `agent-office`. They will be renamed in a future version.
 
-### Recommended: install from Terminal (install.sh)
+### Mac: recommended, install from Terminal (install.sh)
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash
@@ -44,10 +44,10 @@ The app is not signed or notarized by Apple, so install.sh removes the download 
 - To install a specific version:
 
   ```bash
-  curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash -s -- --version 0.1.0
+  curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash -s -- --version 0.1.1
   ```
 
-### Install the .dmg by hand
+### Mac: install the .dmg by hand
 
 1. Download the .dmg for your Mac from [Releases](https://github.com/kazuya83/hitori-company-releases/releases/latest).
    - Apple silicon (M1 or later): `hitori-company-<version>-mac-arm64.dmg`
@@ -84,7 +84,18 @@ Apple's instructions:
 - [Safely open apps on your Mac](https://support.apple.com/102445)
 - [Open a Mac app from an unknown developer (macOS 14)](https://support.apple.com/guide/mac-help/mh40616/14.0/mac/14.0)
 
+### Windows: install with the setup .exe
+
+1. Download `hitori-company-<version>-windows-x64-setup.exe` from [Releases](https://github.com/kazuya83/hitori-company-releases/releases/latest).
+2. Open the .exe you downloaded. If you see "Windows protected your PC", click **More info**, then **Run anyway** (this appears because the app is distributed for free by an individual and is not signed; please decide for yourself whether to run it).
+3. Follow the setup steps. When it is done, you can open ひとりカンパニー (Hitori Company) from the Start menu.
+
+To check that the .exe is correct, compare the value in `SHA256SUMS.txt` from the same release with the output of `Get-FileHash .\hitori-company-<version>-windows-x64-setup.exe` in PowerShell.
+install.sh is for Mac only and is not used on Windows.
+
 ## Uninstall
+
+### Mac
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash -s -- --uninstall
@@ -97,6 +108,12 @@ Your app data (AI employees, departments, and other settings) is not deleted. If
 ```
 ~/Library/Application Support/io.github.kazuya83.hitoricompany
 ```
+
+### Windows
+
+Open Settings > Apps > Installed apps, click "..." next to ひとりカンパニー (Hitori Company), and choose Uninstall.
+
+Your app data is not deleted. If you no longer need it, delete `%APPDATA%\io.github.kazuya83.hitoricompany` yourself.
 
 ## Price
 

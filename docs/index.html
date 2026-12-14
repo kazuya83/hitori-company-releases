@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ひとりカンパニー ― ひとりのまま、AI の部署を持とう。</title>
-<meta name="description" content="ひとりカンパニーは、役割ごとの AI エージェント社員をチームにして、仕事を任せる Mac アプリです。無料で、すべての機能を使えます。">
+<meta name="description" content="ひとりカンパニーは、役割ごとの AI エージェント社員をチームにして、仕事を任せる Mac・Windows アプリです。無料で、すべての機能を使えます。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="ひとりカンパニー ― ひとりのまま、AI の部署を持とう。">
-<meta property="og:description" content="AI 社員が働くオフィスを、あなたの Mac に。無料で、すべての機能を使えます。">
+<meta property="og:description" content="AI 社員が働くオフィスを、あなたのパソコンに。無料で、すべての機能を使えます。">
 <meta property="og:url" content="https://kazuya83.github.io/hitori-company-releases/">
 <meta property="og:image" content="https://kazuya83.github.io/hitori-company-releases/img/ogp_1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -41,29 +41,41 @@
     <div class="wrap hero-inner">
       <img class="hero-icon" src="img/icon-192.png" srcset="img/icon-192.png 1x, img/icon-384.png 2x" width="120" height="120" alt="ひとりカンパニーのアイコン">
       <p class="tagline">ひとりカンパニー ― ひとりのまま、<span class="nw">AI の部署を持とう。</span></p>
-      <h1>AI 社員が働く<span class="nw">オフィスを、</span><br class="br-sp">あなたの Mac に。</h1>
+      <h1>AI 社員が働く<span class="nw">オフィスを、</span><br class="br-sp">あなたのパソコンに。</h1>
       <p class="lead">
-        役割ごとの AI エージェント社員をチームにして、仕事を任せる Mac アプリです。社員はオフィスの席で働き、作業中は「いま何をしているか」が頭の上の吹き出しに出ます。<br>
+        役割ごとの AI エージェント社員をチームにして、仕事を任せる Mac・Windows アプリです。社員はオフィスの席で働き、作業中は「いま何をしているか」が頭の上の吹き出しに出ます。<br>
         どんな社員を入れればいいか迷ったら、人事役の AI に相談できます。無料で、すべての機能を使えます。
       </p>
 
       <!-- ===== すぐ使うための場所 ===== -->
       <div class="get" id="get">
-        <p class="get-label">ターミナルに貼って実行する（おすすめ）</p>
+        <div class="get-os get-mac" id="get-mac">
+        <p class="get-label">Mac: ターミナルに貼って実行する（おすすめ）</p>
         <div class="codebox codebox-hero">
           <pre><code>curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash</code></pre>
           <button type="button" class="copy-btn" data-copy hidden>コピー</button>
         </div>
         <p class="get-sub">お使いの Mac（Apple シリコンか Intel か）に合う版を選んで、「アプリケーション」フォルダに入れます。</p>
 
-        <p class="get-label">.dmg をダウンロードして入れる</p>
+        <p class="get-label">Mac: .dmg をダウンロードして入れる</p>
         <div class="dmg-btns">
-          <a class="btn btn-primary btn-dmg" href="https://github.com/kazuya83/hitori-company-releases/releases/download/v0.1.0/hitori-company-0.1.0-mac-arm64.dmg">Apple シリコン用 .dmg を<span class="nw">ダウンロード</span></a>
-          <a class="btn btn-outline btn-dmg" href="https://github.com/kazuya83/hitori-company-releases/releases/download/v0.1.0/hitori-company-0.1.0-mac-x64.dmg">Intel 用 .dmg を<span class="nw">ダウンロード</span></a>
+          <a class="btn btn-primary btn-dmg" href="https://github.com/kazuya83/hitori-company-releases/releases/download/v0.1.1/hitori-company-0.1.1-mac-arm64.dmg">Apple シリコン用 .dmg を<span class="nw">ダウンロード</span></a>
+          <a class="btn btn-outline btn-dmg" href="https://github.com/kazuya83/hitori-company-releases/releases/download/v0.1.1/hitori-company-0.1.1-mac-x64.dmg">Intel 用 .dmg を<span class="nw">ダウンロード</span></a>
         </div>
-        <p class="not-mac" id="not-mac" hidden role="note">今は Mac 専用です。この端末（Windows・Linux・スマホなど）では使えません。Mac でこのページを開くと入れられます。</p>
-        <p class="get-sub">v0.1.0・無料。チップの種類は、アップルメニュー ＞「この Mac について」で分かります（Apple M〜 なら Apple シリコン、Intel 〜 なら Intel）。<br>
+        <p class="get-sub">v0.1.1・無料。チップの種類は、アップルメニュー ＞「この Mac について」で分かります（Apple M〜 なら Apple シリコン、Intel 〜 なら Intel）。<br>
         Apple の署名・公証を受けていないため、.dmg から入れると、はじめて開くときに macOS の警告が出ます（<a href="#first-open">開き方</a>）。</p>
+        </div>
+
+        <div class="get-os get-win" id="get-win">
+        <p class="get-label">Windows: セットアップをダウンロードして入れる</p>
+        <div class="dmg-btns">
+          <a class="btn btn-outline btn-dmg" id="win-btn" href="https://github.com/kazuya83/hitori-company-releases/releases/download/v0.1.1/hitori-company-0.1.1-windows-x64-setup.exe">Windows 用セットアップ（.exe）を<span class="nw">ダウンロード</span></a>
+        </div>
+        <p class="get-sub">v0.1.1・無料。Windows 10・11（64 ビット）用です。ダウンロードした .exe を開くと、日本語のセットアップが始まります。<br>
+        署名を受けていないため、はじめに「Windows によって PC が保護されました」と出ることがあります（<a href="#windows">入れ方</a>）。</p>
+        </div>
+
+        <p class="not-mac" id="not-mac" hidden role="note">いまは Mac と Windows 用です。この端末（Linux・スマホなど）では使えません。Mac か Windows のパソコンでこのページを開くと入れられます。</p>
         <p class="get-links"><a href="https://github.com/kazuya83/hitori-company-releases/releases">すべての版（Releases）</a> ／ <a href="#install">入れ方のくわしい説明</a></p>
       </div>
     </div>
@@ -140,10 +152,11 @@
   <section id="requirements" class="section section-alt">
     <div class="wrap narrow">
       <h2>動く環境</h2>
-      <p class="notice"><strong>macOS 専用です。</strong>Windows・Linux 用はありません。</p>
+      <p class="notice"><strong>Mac と Windows で使えます。</strong>Linux 用はありません。</p>
       <ul class="list">
         <li>macOS が動く Mac（Apple シリコン・Intel のどちらも、それぞれ用の .dmg があります）</li>
-        <li>事前に入れておくもの: <strong>git</strong>・<strong>GitHub CLI（gh）</strong>（<code>gh auth login</code> でサインインしておいてください）</li>
+        <li>Windows 10・11（64 ビット）のパソコン（v0.1.1 から。セットアップの .exe があります）</li>
+        <li>事前に入れておくもの: <strong>git</strong>・<strong>GitHub CLI（gh）</strong>（<code>gh auth login</code> でサインインしておいてください）。Windows では、git は <a href="https://gitforwindows.org/">Git for Windows</a> を入れてください（Claude Code も使います）</li>
         <li><strong>使う AI エージェント</strong>: Claude Code（最初の設定）・Codex CLI・Gemini CLI・Cursor CLI から、社員ごとに選べます。Claude Code 以外は、設定の「エージェント」で使うにすると選べます。どれもこのアプリには入っていないので、ご自身で入れてください。AI の利用料は別で、お使いの AI サービスの API キーなどで使った分だけかかります。このアプリからの請求はありません。</li>
         <li>最初から入っている顔写真は AI で作った実在しない人物です。</li>
       </ul>
@@ -156,9 +169,9 @@
     <div class="wrap narrow">
       <h2>ダウンロードとインストール</h2>
       <p>ひとりカンパニーは無料です。配る専用の公開リポジトリの Releases と、インストール用のスクリプト（install.sh）から配っています。</p>
-      <p>今の版（v0.1.0）では、作業フォルダの名前は <code class="nw">~/AgentOffice</code>、実行ファイルの名前は <code class="nw">agent-office</code> のままです（次の版で直します）。</p>
+      <p>今の版（v0.1.1）では、作業フォルダの名前は <code class="nw">~/AgentOffice</code>、実行ファイルの名前は <code class="nw">agent-office</code> のままです（次の版で直します）。</p>
 
-      <h3>おすすめ: ターミナルから入れる（install.sh）</h3>
+      <h3>Mac: おすすめはターミナルから入れる（install.sh）</h3>
       <div class="codebox">
         <pre><code>curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash</code></pre>
         <button type="button" class="copy-btn" data-copy hidden>コピー</button>
@@ -169,13 +182,13 @@
         <li>新しい版に入れ直すときは、同じコマンドをもう一度実行します。アプリが開いていたら、いったん終了してから入れ直し、もう一度開きます。</li>
         <li>版を指定して入れるとき:
           <div class="codebox">
-            <pre><code>curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash -s -- --version 0.1.0</code></pre>
+            <pre><code>curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash -s -- --version 0.1.1</code></pre>
             <button type="button" class="copy-btn" data-copy hidden>コピー</button>
           </div>
         </li>
       </ul>
 
-      <h3>.dmg をダウンロードして手で入れる</h3>
+      <h3>Mac: .dmg をダウンロードして手で入れる</h3>
       <ol class="list">
         <li><a href="https://github.com/kazuya83/hitori-company-releases/releases/latest">Releases</a> から、お使いの Mac に合う .dmg をダウンロードします。
           <ul>
@@ -185,6 +198,14 @@
         </li>
         <li>.dmg を開き、中のアプリを「アプリケーション」フォルダに入れます。</li>
       </ol>
+
+      <h3 id="windows">Windows: セットアップの .exe で入れる</h3>
+      <ol class="list">
+        <li><a href="https://github.com/kazuya83/hitori-company-releases/releases/download/v0.1.1/hitori-company-0.1.1-windows-x64-setup.exe">Windows 用セットアップ</a>（<code>hitori-company-&lt;版&gt;-windows-x64-setup.exe</code>）をダウンロードします。</li>
+        <li>ダウンロードした .exe を開きます。「Windows によって PC が保護されました」と出たら、<strong>「詳細情報」</strong>を押してから<strong>「実行」</strong>を押します（個人が無料で配っているもので、署名を受けていないために出ます。実行するかは、ご自身で判断してください）。</li>
+        <li>セットアップの案内に沿って進めます。入れ終わると、スタートメニューから「ひとりカンパニー」を開けます。</li>
+      </ol>
+      <p>新しい版に入れ直すときは、新しいセットアップをダウンロードして、同じように開きます。install.sh は Mac 用で、Windows では使いません。</p>
     </div>
   </section>
 
@@ -238,15 +259,22 @@
   <section id="data" class="section">
     <div class="wrap narrow">
       <h2>データの場所とアンインストール</h2>
-      <p>アプリのデータ（AI 社員・部署などの設定）は、あなたの Mac の次のフォルダに置かれます。</p>
+      <p>アプリのデータ（AI 社員・部署などの設定）は、あなたのパソコンの次のフォルダに置かれます。</p>
+      <p>Mac:</p>
       <pre><code>~/Library/Application Support/io.github.kazuya83.hitoricompany</code></pre>
+      <p>Windows:</p>
+      <pre><code>%APPDATA%\io.github.kazuya83.hitoricompany</code></pre>
 
-      <h3>アンインストール</h3>
+      <h3>アンインストール（Mac）</h3>
       <div class="codebox">
         <pre><code>curl -fsSL https://raw.githubusercontent.com/kazuya83/hitori-company-releases/main/install.sh | bash -s -- --uninstall</code></pre>
         <button type="button" class="copy-btn" data-copy hidden>コピー</button>
       </div>
       <p>「アプリケーション」フォルダからアプリを消します。手で消すときは、アプリをゴミ箱に入れてください。<br>
+      アプリのデータは消しません。いらなくなったら、上のフォルダをご自身で消してください。</p>
+
+      <h3>アンインストール（Windows）</h3>
+      <p>「設定」＞「アプリ」＞「インストールされているアプリ」で「ひとりカンパニー」の「…」から「アンインストール」を選びます。<br>
       アプリのデータは消しません。いらなくなったら、上のフォルダをご自身で消してください。</p>
     </div>
   </section>
@@ -257,9 +285,9 @@
       <h2>アプリが何をして、何をしないか</h2>
       <p>このアプリが何をして、何をしないかを書いておきます。</p>
       <ul class="list">
-        <li>ひとりカンパニーは、あなたの Mac に入っている AI エージェント（Claude Code（最初の設定）・Codex CLI・Gemini CLI・Cursor CLI のうち、社員ごとに選んだもの）・git・gh を呼び出して動きます。AI に仕事の内容を送るのは、あなたが入れたそのエージェントです。</li>
+        <li>ひとりカンパニーは、あなたのパソコンに入っている AI エージェント（Claude Code（最初の設定）・Codex CLI・Gemini CLI・Cursor CLI のうち、社員ごとに選んだもの）・git・gh を呼び出して動きます。AI に仕事の内容を送るのは、あなたが入れたそのエージェントです。</li>
         <li>いまの版のひとりカンパニーには、使い方のデータや仕事の内容を、開発者に送る仕組みは入っていません。</li>
-        <li>install.sh は、上のコマンドの URL を開けば、実行する前に中身を読めます。</li>
+        <li>install.sh（Mac 用）は、上のコマンドの URL を開けば、実行する前に中身を読めます。</li>
       </ul>
       <p>ソースコードは <a href="https://github.com/kazuya83/hitori-company">https://github.com/kazuya83/hitori-company</a> にあります。ライセンスは、見るのは自由だが、改変・再配布はできない独自のライセンスです（LICENSE をご覧ください）。</p>
 
@@ -287,13 +315,13 @@
         <dd>ひとりカンパニーは無料で、すべての機能を使えます。購入や月額料金はありません。AI の利用料は別で、お使いの AI サービスの API キーなどで使った分だけ、そのサービスに直接お支払いいただきます。</dd>
 
         <dt>Windows や Linux でも使えますか？</dt>
-        <dd>使えません。ひとりカンパニーは Mac 用のアプリです（Apple シリコン用・Intel 用の .dmg があります）。</dd>
+        <dd>Windows では使えます（v0.1.1 から。Windows 10・11 の 64 ビット用のセットアップがあります。<a href="#windows">入れ方</a>）。Linux では使えません。</dd>
 
         <dt>はじめて開くときに警告が出ました。</dt>
         <dd>Apple の署名・公証を受けていないアプリのため、はじめて開くときに macOS の警告が出ます。macOS 15 以降では、上の<a href="#first-open">「はじめて開くとき」</a>の手順（「システム設定」＞「プライバシーとセキュリティ」の「このまま開く」）で開けます。install.sh で入れた場合は、ダウンロードしたときに付く印を外してから入れます。「壊れているため開けません」と出たときは、<a href="#damaged">こちらの手順</a>を見てください。</dd>
 
         <dt>新しい版はどう入れますか？</dt>
-        <dd>同じインストールのコマンドをもう一度実行します。アプリが開いていたら、いったん終了してから入れ直し、もう一度開きます。.dmg で入れた場合は、<a href="https://github.com/kazuya83/hitori-company-releases/releases/latest">Releases</a> から新しい .dmg をダウンロードして入れ直してください。</dd>
+        <dd>同じインストールのコマンドをもう一度実行します。アプリが開いていたら、いったん終了してから入れ直し、もう一度開きます。.dmg で入れた場合は、<a href="https://github.com/kazuya83/hitori-company-releases/releases/latest">Releases</a> から新しい .dmg をダウンロードして入れ直してください。Windows では、新しいセットアップの .exe をダウンロードして開きます。</dd>
 
         <dt>ソースコードは見られますか？</dt>
         <dd>はい。<a href="https://github.com/kazuya83/hitori-company">https://github.com/kazuya83/hitori-company</a> にあります。ライセンスは、見るのは自由だが、改変・再配布はできない独自のライセンスです（LICENSE をご覧ください）。</dd>
@@ -307,7 +335,7 @@
       <img src="img/icon-192.png" srcset="img/icon-192.png 1x, img/icon-384.png 2x" width="72" height="72" alt="">
       <p class="tagline">ひとりカンパニー ― ひとりのまま、<span class="nw">AI の部署を持とう。</span></p>
       <a class="btn btn-primary" href="https://github.com/kazuya83/hitori-company-releases/releases/latest">無料でダウンロード</a>
-      <p class="cta-note">macOS 専用（Apple シリコン・Intel）</p>
+      <p class="cta-note">Mac（Apple シリコン・Intel）・Windows（10・11、64 ビット）</p>
     </div>
   </section>
 
@@ -315,7 +343,7 @@
 
 <footer class="footer">
   <div class="wrap">
-    <p>ひとりカンパニーは個人が作り、無料で配っている Mac アプリです。</p>
+    <p>ひとりカンパニーは個人が作り、無料で配っている Mac・Windows アプリです。</p>
     <p><a href="https://github.com/kazuya83/hitori-company-releases">GitHub（配る専用のリポジトリ）</a> ／ <a href="https://github.com/kazuya83/hitori-company">ソースコード</a></p>
   </div>
 </footer>
@@ -353,12 +381,23 @@
     }
   })();
 
-  // Mac 以外（Windows・Linux・スマホ・タブレット）で開いたときは「今は Mac 専用です」を出す
+  // Windows で開いたときは、Windows 用を先に出して目立たせる。
+  // Mac でも Windows でもない端末（Linux・スマホ・タブレット）では「いまは Mac と Windows 用です」を出す
   (function () {
     var ua = navigator.userAgent;
     var isMacUA = /Macintosh|Mac OS X/i.test(ua) && !/iPhone|iPad|iPod|Mobile/i.test(ua);
     var isIPad = /Macintosh/i.test(ua) && navigator.maxTouchPoints > 1; // iPad は Mac と名乗ることがある
-    if (!isMacUA || isIPad) {
+    var isWin = /Windows NT/i.test(ua) && !/Windows Phone|Mobile/i.test(ua);
+    if (isWin) {
+      var win = document.getElementById('get-win');
+      var mac = document.getElementById('get-mac');
+      var btn = document.getElementById('win-btn');
+      if (win && mac) mac.parentNode.insertBefore(win, mac);
+      if (btn) { btn.classList.remove('btn-outline'); btn.classList.add('btn-primary'); }
+      // Mac のボタンは控えめにする
+      var macBtns = mac ? mac.querySelectorAll('.btn-primary') : [];
+      for (var i = 0; i < macBtns.length; i++) { macBtns[i].classList.remove('btn-primary'); macBtns[i].classList.add('btn-outline'); }
+    } else if (!isMacUA || isIPad) {
       var el = document.getElementById('not-mac');
       if (el) el.hidden = false;
     }
@@ -368,5 +407,6 @@
 </body>
 </html>
 <!-- 変更履歴
+  2026-12-14 Windows 版（v0.1.1）を追加。Windows で開いたときは Windows 用のボタンを先に出して目立たせる。Mac 用のリンクも v0.1.1 にした
   2026-12-08 14:2x 渡辺: office.png・hr.png を社長の画面写真（12/8 14:00 撮影）に差しかえ、2枚の alt を画像の中身に合わせて書きかえた。twitter:image を足した（site_owner_images）
 -->
